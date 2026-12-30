@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimal athletic dumbbell + pulse glyph -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,45h6v18h-6zM32,40h7v28h-7zM69,40h7v28h-7zM78,45h6v18h-6zM39,51h30v6h-30z" />
+    <path
+        android:fillColor="#A8C7FA"
+        android:pathData="M43,35h22v4h-22z" />
+</vector>
